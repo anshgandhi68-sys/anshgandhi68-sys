@@ -1,49 +1,89 @@
 <div align="center">
 
-<img src="./assets/header.svg" width="100%" alt="Ansh Gandhi — Doomsday Protocol"/>
+<img src="./assets/doom-hero.png" width="100%" alt="Ansh Gandhi — Doctor Doom Doomsday Protocol"/>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=26&duration=2800&pause=900&color=39FF88&center=true&vCenter=true&width=900&lines=%E2%9A%A1+INITIATING+DOOMSDAY+PROTOCOL...;Founder+%40+workivo.in;Technology+Builder+%E2%80%A2+Independent+Researcher;I+don't+debug.+I+rewrite+timelines.;The+multiverse+runs+on+my+code." alt="Typing SVG"/></a>
+<br/><br/>
+
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=25&duration=2600&pause=900&color=39FF88&center=true&vCenter=true&width=920&lines=%E2%9A%A1+DOOMSDAY+PROTOCOL+ONLINE+%E2%80%94+CASTLE+DOOM+616;ANSH+GANDHI+%2F%2F+VICTOR+VON+CODE;Founder+%40+workivo.in+%E2%80%A2+Independent+AI+Researcher;I+don't+debug.+I+recompile+timelines.;ALL+HOPE+LIES+IN+DOOM." alt="Typing SVG"/></a>
 
 <p>
-  <a href="https://ansh-gandhi.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-ENTER_THE_MULTIVERSE-39ff88?style=for-the-badge&labelColor=05070a&logo=vercel&logoColor=39ff88"/></a>
-  <a href="https://workivo.in"><img src="https://img.shields.io/badge/WORKIVO.IN-HQ-39ff88?style=for-the-badge&labelColor=05070a&logo=rocket&logoColor=39ff88"/></a>
-  <a href="https://www.linkedin.com/in/ansh-a-gandhi-76257b420/"><img src="https://img.shields.io/badge/LINKEDIN-ASSEMBLE-39ff88?style=for-the-badge&labelColor=05070a&logo=linkedin&logoColor=39ff88"/></a>
-  <a href="https://www.instagram.com/anshhgandhii_/"><img src="https://img.shields.io/badge/INSTAGRAM-TRANSMISSIONS-39ff88?style=for-the-badge&labelColor=05070a&logo=instagram&logoColor=39ff88"/></a>
-  <img src="https://komarev.com/ghpvc/?username=anshgandhi68-sys&label=SOULS+ENTERED&color=0f7a3d&style=for-the-badge&labelColor=05070a"/>
+  <a href="https://ansh-gandhi.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-ENTER_LATVERIA-39ff88?style=for-the-badge&labelColor=05070a&logo=vercel&logoColor=39ff88" alt="Portfolio"/></a>
+  <a href="https://workivo.in"><img src="https://img.shields.io/badge/WORKIVO.IN-CITADEL_HQ-39ff88?style=for-the-badge&labelColor=05070a&logo=rocket&logoColor=39ff88" alt="Workivo"/></a>
+  <a href="https://www.linkedin.com/in/ansh-a-gandhi-76257b420/"><img src="https://img.shields.io/badge/LINKEDIN-SUMMON_DOOM-39ff88?style=for-the-badge&labelColor=05070a&logo=linkedin&logoColor=39ff88" alt="LinkedIn"/></a>
+  <a href="https://www.instagram.com/anshhgandhii_/"><img src="https://img.shields.io/badge/INSTAGRAM-TRANSMISSIONS-39ff88?style=for-the-badge&labelColor=05070a&logo=instagram&logoColor=39ff88" alt="Instagram"/></a>
+  <img src="https://komarev.com/ghpvc/?username=anshgandhi68-sys&label=SOULS+SUMMONED&color=0f7a3d&style=for-the-badge&labelColor=05070a" alt="Profile Views"/>
 </p>
 
-<img src="./assets/divider.svg" width="100%"/>
+<img src="./assets/decree.svg" width="96%" alt="Decree of Doom"/>
 
-## ⚡ CLASSIFIED FILE
+<img src="./assets/divider.svg" width="100%" alt="Divider"/>
 
-<img src="./assets/dossier.svg" width="90%" alt="Classified dossier"/>
+## 🎭 THE IRON MASK & IMPERIAL DOSSIER
 
-<img src="./assets/divider.svg" width="100%"/>
+<table>
+<tr>
+<td width="34%" valign="middle" align="center">
 
-## 🛡️ THE ARSENAL
+<img src="./assets/doom-3d-mask.jpg" width="100%" alt="3D Doctor Doom Metallic Relic Mask"/>
 
-<img src="https://skillicons.dev/icons?i=ts,js,python,react,nextjs,nodejs,flask,html,css,tailwind,git,github,vercel,docker,linux,vscode&perline=8&theme=dark" alt="Skills"/>
+</td>
+<td width="66%" valign="middle" align="center">
 
-<img src="./assets/divider.svg" width="100%"/>
+<img src="./assets/dossier.svg" width="100%" alt="Latverian Imperial Dossier"/>
 
-## 🌌 MULTIVERSE OPERATIONS
+</td>
+</tr>
+</table>
+
+<img src="./assets/divider.svg" width="100%" alt="Divider"/>
+
+## 🏰 CASTLE DOOM COMMAND CORE & THE ARSENAL
+
+<img src="./assets/doom-3d-throne.jpg" width="96%" alt="3D Castle Doom Command Chamber and Reactor Core"/>
+
+<br/><br/>
+
+<img src="https://skillicons.dev/icons?i=ts,js,python,cpp,react,nextjs,nodejs,flask,html,css,tailwind,git,github,vercel,docker,linux&perline=8&theme=dark" alt="Technical Arsenal"/>
+
+<br/><br/>
+
+<p>
+  <img src="https://img.shields.io/badge/-AI_AGENTS_%26_LLMS-0f7a3d?style=for-the-badge&labelColor=05070a&logo=openai&logoColor=39ff88" alt="AI Agents"/>
+  <img src="https://img.shields.io/badge/-LOCAL_INFERENCE_(C%2B%2B)-0f7a3d?style=for-the-badge&labelColor=05070a&logo=cplusplus&logoColor=39ff88" alt="Local Inference"/>
+  <img src="https://img.shields.io/badge/-FULL--STACK_SAAS-0f7a3d?style=for-the-badge&labelColor=05070a&logo=nextdotjs&logoColor=39ff88" alt="Full-Stack SaaS"/>
+  <img src="https://img.shields.io/badge/-WEBGL_%26_3D_SHADERS-0f7a3d?style=for-the-badge&labelColor=05070a&logo=webgl&logoColor=39ff88" alt="WebGL 3D"/>
+  <img src="https://img.shields.io/badge/-SELF--HOSTED_FINTECH-0f7a3d?style=for-the-badge&labelColor=05070a&logo=razorpay&logoColor=39ff88" alt="Fintech"/>
+  <img src="https://img.shields.io/badge/-REVERSE_ENGINEERING-0f7a3d?style=for-the-badge&labelColor=05070a&logo=gnubash&logoColor=39ff88" alt="Reverse Engineering"/>
+</p>
+
+<img src="./assets/divider.svg" width="100%" alt="Divider"/>
+
+## 🦾 MULTIVERSE OPERATIONS
+
+<img src="./assets/doom-3d-gauntlet.jpg" width="96%" alt="3D Doctor Doom Armored Gauntlet Projecting Hologram"/>
+
+<br/><br/>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
 ### 💸 [ANSH-UPI](https://github.com/anshgandhi68-sys/ANSH-UPI)
-Self-hosted UPI & COD payment gateway — zero platform fees, dynamic QR, WhatsApp OTP, auto verification.
+> **OPERATION // ZERO-TRIBUTE LEDGER**
 
-`JavaScript` · `Payments` · `Self-hosted`
+Self-hosted UPI & COD payment gateway with zero per-transaction platform fees, universal JS checkout, dynamic QR, WhatsApp OTP, and automated verification.
+
+`JavaScript` · `Payments` · `Self-Hosted`
 
 </td>
 <td width="50%" valign="top">
 
-### 🏢 [WORKIVO 2.0](https://github.com/anshgandhi68-sys/WORKIVO-2.0)
-The next version of the Workivo platform — built by the founder himself.
+### 🏢 [WORKIVO-2.0](https://github.com/anshgandhi68-sys/WORKIVO-2.0)
+> **OPERATION // SOVEREIGN CITADEL**
 
-`TypeScript` · `SaaS`
+Next-generation evolution of the Workivo platform — engineered directly by the founder for high-velocity execution.
+
+`TypeScript` · `SaaS` · `Flagship`
 
 </td>
 </tr>
@@ -51,17 +91,21 @@ The next version of the Workivo platform — built by the founder himself.
 <td width="50%" valign="top">
 
 ### 🧠 [Strata](https://github.com/anshgandhi68-sys/Strata)
-Run big LLMs on consumer hardware — one-click install, local OpenAI/Anthropic-compatible API.
+> **OPERATION // LOCAL NEURAL CORE**
 
-`AI` · `Inference`
+Run `Qwen3.8-Flash-Next` on consumer hardware with one-click install — custom `C++` Strata inference engine serving an OpenAI/Anthropic API on localhost.
+
+`C++` · `Local LLM` · `Inference Engine`
 
 </td>
 <td width="50%" valign="top">
 
-### 🧪 [vibe-engineering](https://github.com/anshgandhi68-sys/vibe-engineering-ansh-)
-38 engineering discipline skills for AI coding agents — quality gates, testing, deployment.
+### 🧪 [vibe-engineering-ansh-](https://github.com/anshgandhi68-sys/vibe-engineering-ansh-)
+> **OPERATION // 38 ARCANE DISCIPLINES**
 
-`AI Agents` · `Skills`
+38 battle-tested engineering discipline skills for Claude Code & Codex — research, quality gates, testing, deployment, and gap analysis.
+
+`Shell` · `AI Agents` · `Engineering`
 
 </td>
 </tr>
@@ -69,42 +113,66 @@ Run big LLMs on consumer hardware — one-click install, local OpenAI/Anthropic-
 <td width="50%" valign="top">
 
 ### 🔩 [Goated](https://github.com/anshgandhi68-sys/Goated)
-Agent skill for detailed isometric illustrations of real machines — polished SVGs, WebGL shaders.
+> **OPERATION // 3D ISOMETRIC FORGE**
 
-`JavaScript` · `SVG` · `WebGL`
+Agent skill for crafting intricate, interactive isometric illustrations of real-world machines — polished SVGs paired with WebGL shaders and 3D effects.
+
+`JavaScript` · `3D` · `WebGL` · `SVG`
 
 </td>
 <td width="50%" valign="top">
 
-### 🕵️ [Digital Detective](https://github.com/anshgandhi68-sys/digital-detective-8009-)
-Investigation tooling from the hackathon front lines.
+### 🔬 [rea--ANSH-](https://github.com/anshgandhi68-sys/rea--ANSH-)
+> **OPERATION // BINARY MIND-PROBE**
 
-`Python`
+Reverse-engineer anything with autonomous agents — tracing from high-level application behavior all the way down to native binaries.
+
+`TypeScript` · `Agents` · `Reverse Engineering`
 
 </td>
 </tr>
 </table>
 
-<img src="./assets/divider.svg" width="100%"/>
+<details>
+<summary><b>⚡ UNSEAL FULL LATVERIAN ARCHIVES (MORE OPERATIONS)</b></summary>
+<br/>
 
-## 📡 POWER READINGS
+| Operation | Domain | Stack | Link |
+| :--- | :--- | :--- | :--- |
+| **CIVORA** | Autonomous Platform | `Python` | [Explore](https://github.com/anshgandhi68-sys/CIVORA) |
+| **Ansh-Gandhi** | Official Digital Identity Platform | `TypeScript` | [Explore](https://github.com/anshgandhi68-sys/Ansh-Gandhi) |
+| **next-bench** | Comprehensive Tool for Students | `TypeScript` | [Explore](https://github.com/anshgandhi68-sys/next-bench) |
+| **Nettacker** | Automated Pentesting & Vulnerability Scanner | `Python` | [Explore](https://github.com/anshgandhi68-sys/Nettacker) |
+| **awesome-ai-apps** | RAG, Agents & AI Workflows Collection | `Python` | [Explore](https://github.com/anshgandhi68-sys/awesome-ai-apps) |
+| **claude-builders-bounty** | Community Bounty Board for AI Builders | `Community` | [Explore](https://github.com/anshgandhi68-sys/claude-builders-bounty) |
 
-<img src="https://github-readme-stats.vercel.app/api?username=anshgandhi68-sys&show_icons=true&hide_border=true&bg_color=05070a&title_color=39ff88&icon_color=39ff88&text_color=d8ffe9&ring_color=39ff88&count_private=true&include_all_commits=true" height="170"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=anshgandhi68-sys&layout=compact&hide_border=true&bg_color=05070a&title_color=39ff88&text_color=d8ffe9" height="170"/>
+</details>
 
-<img src="https://streak-stats.demolab.com?user=anshgandhi68-sys&hide_border=true&background=05070A&ring=39FF88&fire=39FF88&currStreakLabel=39FF88&sideLabels=D8FFE9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9AA7B1&stroke=0F7A3D" width="80%"/>
+<img src="./assets/divider.svg" width="100%" alt="Divider"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=anshgandhi68-sys&bg_color=05070a&color=d8ffe9&line=39ff88&point=ffffff&area=true&area_color=0f7a3d&hide_border=true&title_color=39ff88&custom_title=TIMELINE%20DISTORTION%20GRAPH" width="100%"/>
+## 📡 LATVERIAN REACTOR TELEMETRY
 
-<img src="./assets/divider.svg" width="100%"/>
+<img src="./assets/telemetry.svg" width="96%" alt="Latverian Reactor Telemetry and Language Matrix"/>
 
-## 🐍 THE DEVOURER OF COMMITS
+<br/><br/>
+
+<img src="https://streak-stats.demolab.com?user=anshgandhi68-sys&hide_border=true&background=05070A&ring=39FF88&fire=39FF88&currStreakLabel=39FF88&sideLabels=D8FFE9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9AA7B1&stroke=0F7A3D" width="76%" alt="Doomsday Contribution Streak"/>
+
+<img src="./assets/divider.svg" width="100%" alt="Divider"/>
+
+## 🐍 THE WORLD SERPENT OF LATVERIA
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anshgandhi68-sys/anshgandhi68-sys/output/snake-dark.svg"/>
-  <img src="https://raw.githubusercontent.com/anshgandhi68-sys/anshgandhi68-sys/output/snake.svg" alt="snake eating contributions"/>
+  <img src="https://raw.githubusercontent.com/anshgandhi68-sys/anshgandhi68-sys/output/snake.svg" alt="Snake devouring contributions"/>
 </picture>
 
-<img src="./assets/footer.svg" width="100%"/>
+<img src="./assets/divider.svg" width="100%" alt="Divider"/>
+
+## 🌀 THE INCURSION GATE
+
+<img src="./assets/doom-3d-portal.jpg" width="96%" alt="3D Multiverse Incursion Portal"/>
+
+<img src="./assets/footer.svg" width="100%" alt="All Hope Lies In Doom — Built by Ansh Gandhi"/>
 
 </div>
