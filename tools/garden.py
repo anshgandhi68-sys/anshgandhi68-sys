@@ -617,3 +617,46 @@ for name, fn in [("hero", hero), ("divider", divider), ("journal", journal),
     svg = fn()
     (OUT / f"{name}.svg").write_text(svg)
     print(f"{name}.svg  {len(svg)/1024:.0f} KB")
+
+
+# ----------------------------------------------------------------- badges
+def badge(label, col, petal, w=None, h=40, size=13):
+    w = w or int(len(label) * size * 0.78 + 64)
+    sw = f"{0.3 + (len(label) % 5) * 0.37:.2f}"
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" aria-label="{label}">
+<style>.fl{{animation:sp 9s linear infinite;transform-origin:{h/2}px {h/2}px}}@keyframes sp{{100%{{transform:rotate(360deg)}}}}
+.sh{{animation:sh 3.2s ease-in-out infinite;animation-delay:-{sw}s}}@keyframes sh{{0%,100%{{transform:translateX(-{w}px)}}60%{{transform:translateX({w}px)}}}}</style>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2b3a2e"/><stop offset="1" stop-color="#3d4f3a"/></linearGradient>
+<linearGradient id="s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".18"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<clipPath id="c"><rect width="{w}" height="{h}" rx="{h/2}"/></clipPath></defs>
+<g clip-path="url(#c)"><rect width="{w}" height="{h}" fill="url(#g)"/>
+<rect x="{h-6}" width="{w}" height="{h}" fill="{col}" opacity=".22"/>
+<rect class="sh" width="{w*0.5}" height="{h}" fill="url(#s)"/></g>
+<rect x=".75" y=".75" width="{w-1.5}" height="{h-1.5}" rx="{h/2-.75}" fill="none" stroke="{col}" stroke-width="1.5"/>
+<g class="fl">{bloom(h/2, h/2, 13, petal, "#f7e27a", 6)}</g>
+<text x="{(w + h - 8)/2}" y="{h/2 + size*0.36}" text-anchor="middle" font-family="{SANS}" font-size="{size}" font-weight="700" letter-spacing="1.6" fill="#fff8ec">{label}</text>
+</svg>'''
+
+
+BADGES = {
+    "portfolio": ("PORTFOLIO · WALK THE GARDEN", "#f2a65a", "#f7c98a"),
+    "workivo": ("WORKIVO.IN · THE GREENHOUSE", "#7a9c48", "#c5dba0"),
+    "linkedin": ("LINKEDIN · SAY HELLO", "#5b8fd6", "#a9c8f0"),
+    "instagram": ("INSTAGRAM · SNAPSHOTS", "#c27ba0", "#f0b8d4"),
+}
+CHIPS = {
+    "ai": ("AI AGENTS &amp; LLMS", "#8e6bbf", "#c9a7ec"),
+    "inference": ("LOCAL INFERENCE (C++)", "#f2a65a", "#f7c98a"),
+    "saas": ("FULL-STACK SAAS", "#7a9c48", "#c5dba0"),
+    "webgl": ("WEBGL &amp; 3D", "#5b8fd6", "#a9c8f0"),
+    "fintech": ("SELF-HOSTED FINTECH", "#c27ba0", "#f0b8d4"),
+    "re": ("REVERSE ENGINEERING", "#c4a75e", "#ead6a2"),
+}
+(OUT / "badges").mkdir(exist_ok=True)
+for key, (label, col, petal) in BADGES.items():
+    (OUT / "badges" / f"{key}.svg").write_text(badge(label, col, petal))
+for key, (label, col, petal) in CHIPS.items():
+    plain = label.replace("&amp;", "&")
+    (OUT / "badges" / f"chip-{key}.svg").write_text(
+        badge(label, col, petal, w=int(len(plain) * 11 * 0.8 + 52), h=32, size=11))
+print("badges done")

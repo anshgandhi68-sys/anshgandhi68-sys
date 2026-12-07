@@ -7,10 +7,10 @@
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&weight=600&size=26&duration=3200&pause=1100&color=C27BA0&center=true&vCenter=true&width=900&lines=Welcome+to+my+garden+%F0%9F%8C%B8;Founder+%40+workivo.in+%C2%B7+Independent+AI+Researcher;Planting+ideas%2C+growing+products+%F0%9F%8C%B1;Every+great+product+starts+as+a+seed." alt="Typing SVG"/></a>
 
 <p>
-  <a href="https://ansh-gandhi.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-WALK_THE_GARDEN-F2A65A?style=for-the-badge&labelColor=2B3A2E&logo=vercel&logoColor=F7E27A" alt="Portfolio"/></a>
-  <a href="https://workivo.in"><img src="https://img.shields.io/badge/WORKIVO.IN-THE_GREENHOUSE-7A9C48?style=for-the-badge&labelColor=2B3A2E&logo=rocket&logoColor=F7E27A" alt="Workivo"/></a>
-  <a href="https://www.linkedin.com/in/ansh-a-gandhi-76257b420/"><img src="https://img.shields.io/badge/LINKEDIN-SAY_HELLO-5B8FD6?style=for-the-badge&labelColor=2B3A2E&logo=linkedin&logoColor=F7E27A" alt="LinkedIn"/></a>
-  <a href="https://www.instagram.com/anshhgandhii_/"><img src="https://img.shields.io/badge/INSTAGRAM-SNAPSHOTS-C27BA0?style=for-the-badge&labelColor=2B3A2E&logo=instagram&logoColor=F7E27A" alt="Instagram"/></a>
+  <a href="https://ansh-gandhi.vercel.app/"><img src="./assets/badges/portfolio.svg" height="40" alt="Portfolio"/></a>
+  <a href="https://workivo.in"><img src="./assets/badges/workivo.svg" height="40" alt="Workivo"/></a>
+  <a href="https://www.linkedin.com/in/ansh-a-gandhi-76257b420/"><img src="./assets/badges/linkedin.svg" height="40" alt="LinkedIn"/></a>
+  <a href="https://www.instagram.com/anshhgandhii_/"><img src="./assets/badges/instagram.svg" height="40" alt="Instagram"/></a>
   <img src="https://komarev.com/ghpvc/?username=anshgandhi68-sys&label=VISITORS+IN+THE+GARDEN&color=8E6BBF&style=for-the-badge&labelColor=2B3A2E" alt="Profile Views"/>
 </p>
 
@@ -29,12 +29,12 @@
 <br/><br/>
 
 <p>
-  <img src="https://img.shields.io/badge/-AI_AGENTS_%26_LLMS-8E6BBF?style=flat-square&logo=openai&logoColor=white" alt="AI Agents"/>
-  <img src="https://img.shields.io/badge/-LOCAL_INFERENCE_(C%2B%2B)-F2A65A?style=flat-square&logo=cplusplus&logoColor=white" alt="Local Inference"/>
-  <img src="https://img.shields.io/badge/-FULL--STACK_SAAS-7A9C48?style=flat-square&logo=nextdotjs&logoColor=white" alt="Full-Stack SaaS"/>
-  <img src="https://img.shields.io/badge/-WEBGL_%26_3D-5B8FD6?style=flat-square&logo=webgl&logoColor=white" alt="WebGL 3D"/>
-  <img src="https://img.shields.io/badge/-SELF--HOSTED_FINTECH-C27BA0?style=flat-square&logo=razorpay&logoColor=white" alt="Fintech"/>
-  <img src="https://img.shields.io/badge/-REVERSE_ENGINEERING-C4A75E?style=flat-square&logo=gnubash&logoColor=white" alt="Reverse Engineering"/>
+  <img src="./assets/badges/chip-ai.svg" height="32" alt="AI Agents"/>
+  <img src="./assets/badges/chip-inference.svg" height="32" alt="Local Inference"/>
+  <img src="./assets/badges/chip-saas.svg" height="32" alt="Full-Stack SaaS"/>
+  <img src="./assets/badges/chip-webgl.svg" height="32" alt="WebGL 3D"/>
+  <img src="./assets/badges/chip-fintech.svg" height="32" alt="Fintech"/>
+  <img src="./assets/badges/chip-re.svg" height="32" alt="Reverse Engineering"/>
 </p>
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
@@ -135,7 +135,6 @@ Reverse-engineer anything with autonomous agents — tracing from high-level app
 
 <img src="https://streak-stats.demolab.com?user=anshgandhi68-sys&hide_border=true&border_radius=18&background=FFF8EC&ring=8E6BBF&fire=F2A65A&currStreakLabel=7A9C48&sideLabels=3B3346&currStreakNum=3B3346&sideNums=3B3346&dates=A38A6A&stroke=E8D9B8" width="80%" alt="Contribution streak"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=anshgandhi68-sys&bg_color=FFF8EC&color=3B3346&title_color=8E6BBF&line=8E6BBF&point=F2A65A&area=true&area_color=C5DBA0&hide_border=true&radius=18&custom_title=Growth%20through%20the%20seasons" width="100%" alt="Contribution activity graph"/>
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
