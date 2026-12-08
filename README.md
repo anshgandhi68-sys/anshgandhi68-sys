@@ -138,6 +138,12 @@ Reverse-engineer anything with autonomous agents — tracing from high-level app
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
+## 🌼 The Contribution Garden
+
+<img src="https://raw.githubusercontent.com/anshgandhi68-sys/anshgandhi68-sys/output/garden-calendar.svg" width="100%" alt="My contribution calendar drawn as a flower garden — one plant per day"/>
+
+<img src="./assets/divider.svg" width="100%" alt=""/>
+
 ## 🐛 The Garden Caterpillar
 
 <picture>
