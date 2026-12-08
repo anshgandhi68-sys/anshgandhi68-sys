@@ -1,8 +1,9 @@
-name: Garden Caterpillar & Contribution Garden
+name: Garden (auto-update)
 
 on:
   schedule:
-    - cron: "0 */12 * * *"
+    # every hour, so new contributions show up on the profile within ~1h
+    - cron: "17 * * * *"
   workflow_dispatch:
   push:
     branches: [main]
@@ -28,6 +29,7 @@ jobs:
         run: |
           sudo chown -R "$(id -u):$(id -g)" dist
           python3 tools/garden_calendar.py "${{ github.repository_owner }}" dist/garden-calendar.svg
+          python3 tools/garden_streak.py "${{ github.repository_owner }}" dist/garden-streak.svg
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 

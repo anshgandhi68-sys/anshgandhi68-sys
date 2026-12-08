@@ -133,7 +133,7 @@ Reverse-engineer anything with autonomous agents — tracing from high-level app
 
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=anshgandhi68-sys&hide_border=true&border_radius=18&background=FFF8EC&ring=8E6BBF&fire=F2A65A&currStreakLabel=7A9C48&sideLabels=3B3346&currStreakNum=3B3346&sideNums=3B3346&dates=A38A6A&stroke=E8D9B8" width="80%" alt="Contribution streak"/>
+<img src="https://raw.githubusercontent.com/anshgandhi68-sys/anshgandhi68-sys/output/garden-streak.svg" width="100%" alt="Contribution streak — total, current and longest streak"/>
 
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
