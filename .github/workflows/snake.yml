@@ -25,7 +25,9 @@ jobs:
             dist/snake-dark.svg?palette=github-dark&color_snake=#b39ae0&color_dots=#1c2620,#3f6b35,#7a9c48,#f2c23a,#e8879a
 
       - name: Plant the contribution garden
-        run: python3 tools/garden_calendar.py "${{ github.repository_owner }}" dist/garden-calendar.svg
+        run: |
+          sudo chown -R "$(id -u):$(id -g)" dist
+          python3 tools/garden_calendar.py "${{ github.repository_owner }}" dist/garden-calendar.svg
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
